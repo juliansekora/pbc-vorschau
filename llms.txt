@@ -23,3 +23,7 @@
 
 - [Anfrage stellen](https://www.p-b-c.biz/anfrage/)
 - [Kontakt & Anfahrt](https://www.p-b-c.biz/kontakt/)
+
+## Aktuelles
+
+- [Aktuelles aus Flensburg](https://www.p-b-c.biz/aktuelles/): Neuigkeiten, Projekte und Tipps von P-B-C (Sitemap: https://www.p-b-c.biz/aktuelles/sitemap.xml)
